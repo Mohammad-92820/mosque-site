@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسجدالنّبی (صلی الله علیه و آله و سلم)</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        /* تعریف فونت‌ها در سیستم */
+        @font-face {
+            font-family: 'Titr';
+            src: url('fonts/Titr.ttf') format('truetype');
+        }
+    
+        @font-face {
+            font-family: 'Mitra_1';
+            src: url('fonts/Mitra_1.ttf') format('truetype');
+        }
+    
+        /* اعمال فونت به کل سایت (مابقی موارد) */
+        body {
+            font-family: 'Mitra_1', Tahoma, Arial, sans-serif;
+        }
+    
+        /* اعمال فونت اختصاصی به تیترها */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Titr', serif !important;
+        }
+    </style>
+    
+    <style>
+        :root {
+            --primary-green: #11382b;
+            --border-gold: #c5a059;
+            --bg-page: #f7f9f8;
+            --text-dark: #222222;
+            --text-muted: #555555;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Vazirmatn, sans-serif; background-color: var(--bg-page); color: var(--text-dark); line-height: 1.8; }
+        header { background: linear-gradient(to bottom, #164837, var(--primary-green)); color: white; text-align: center; padding: 2.5rem 1rem; border-bottom: 5px solid var(--border-gold); position: relative; }
+        header h1 { font-size: 2.1rem; font-weight: 700; margin-bottom: 0.3rem; }
+        header p { font-size: 1rem; color: #d1e2dd; }
+        .menu-container { position: absolute; top: 20px; right: 20px; }
+        .menu-btn { background: rgba(255, 255, 255, 0.15); border: 1px solid var(--border-gold); color: white; padding: 0.5rem 0.8rem; font-size: 1.2rem; border-radius: 4px; cursor: pointer; }
+        .menu-btn:hover { background: rgba(255, 255, 255, 0.25); }
+        .dropdown-content { display: none; position: absolute; right: 0; top: 45px; background-color: white; min-width: 240px; box-shadow: 0px 8px 16px rgba(0,0,0,0.15); border-radius: 6px; z-index: 1001; border-top: 3px solid var(--border-gold); text-align: right; }
+        .dropdown-content a { color: var(--text-dark); padding: 10px 15px; text-decoration: none; display: block; font-size: 0.9rem; border-bottom: 1px solid #f1f1f1; transition: 0.2s; }
+        .dropdown-content a:hover { background-color: #f8fafc; color: var(--primary-green); padding-right: 20px; }
+        .dropdown-content .menu-header { font-weight: bold; color: var(--primary-green); background-color: #f1f5f9; padding: 8px 15px; font-size: 0.85rem; }
+        .show { display: block; }
+        nav { background-color: white; box-shadow: 0 2px 6px rgba(0,0,0,0.08); display: flex; justify-content: center; border-bottom: 2px solid #e0e0e0; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: var(--primary-green); text-decoration: none; padding: 0.8rem 1.8rem; font-weight: 600; font-size: 0.95rem; transition: all 0.3s; border-bottom: 3px solid transparent; }
+        nav a:hover, nav a.active { color: var(--border-gold); border-bottom-color: var(--border-gold); background-color: #fafafa; }
+        .container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; display: flex; flex-direction: column; gap: 1.5rem; }
+        .poster-box { background: white; border-radius: 6px; padding: 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border: 1px solid #e2e8f0; border-top: 4px solid var(--border-gold); min-height: 350px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--text-muted); text-align: center; }
+        .poster-box h3 { color: var(--primary-green); margin-bottom: 0.5rem; }
+        footer { background-color: var(--primary-green); color: white; text-align: center; padding: 2rem; margin-top: 4rem; border-top: 4px solid var(--border-gold); font-size: 0.9rem; }
+    </style>
+    <!-- کدهای امنیتی و مدرن‌سازی سایت -->
+<script>
+    // غیرفعال کردن کلیک راست برای محافظت از تصاویر و محتوا
+    document.addEventListener('contextmenu', event => event.preventDefault());
+
+    // غیرفعال کردن کلیدهای میانبر کپی و بازرسی کد (F12, Ctrl+Shift+I, Ctrl+U)
+    document.addEventListener('keydown', event => {
+        if (event.key === 'F12' || 
+            (event.ctrlKey && event.shiftKey && (event.key === 'I' || event.key === 'C' || event.key === 'J')) || 
+            (event.ctrlKey && event.key === 'u')) {
+            event.preventDefault();
+        }
+    });
+</script>
+<style>
+    /* جلوگیری از انتخاب و هایلایت متن توسط کاربران دیگر */
+    body {
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+</style>
+
+</head>
+<body>
+    <header>
+        <div class="menu-container">
+            <button onclick="toggleMenu()" class="menu-btn">☰</button>
+            <div id="myDropdown" class="dropdown-content">
+                <div class="menu-header">جلسه قرآن بزرگسالان</div>
+                <a href="ghoran.html">📌 اطلاعیه‌ها و گزارش تصویری</a>
+                
+                <div class="menu-header">هیئت ابناءالحسن (ع)</div>
+                <a href="heyat.html">📌 اطلاعیه‌ها و گزارش تصویری</a>
+                
+                <div class="menu-header">نوجوانان و نونهالان</div>
+                <a href="youth.html">📖 برنامه‌ها، اطلاعیه‌ها و گزارش‌ها</a>
+            </div>
+        </div>
+        <h1>مسجدالنّبی (صلی الله علیه و آله و سلم)</h1>
+        <p>پایگاه رسمی اطلاع‌رسانی و برنامه‌های مسجد</p>
+    </header>
+
+     <nav>
+        <a href="index.html">صفحه اصلی</a>
+        <a href="contact.html">ارتباط با ما</a>
+    </nav>
+    
+    </nav>
+
+    <div class="container">
+        <main>
+                    <!-- بخش جدید: اطلاعیه‌ها و پوسترها -->
+                <!-- بخش اطلاعیه‌ها، پوسترها و کلیپ‌ها -->
+                <div class="section-box">
+                    <h3 style="text-align: center; color: #0b4f34; margin-bottom: 20px;">📢 اطلاعیه‌ها، پوسترها و کلیپ‌های مسجد</h3>
+                    
+                    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+                        
+                        <!-- کلیپ -->
+                        <div style="width: 250px; background: #f9f9f9; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; text-align: center; padding-bottom: 10px;">
+                            <video controls style="width: 100%; display: block;">
+                                <source src="images/clip1.mp4.mp4" type="video/mp4">
+                                مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.
+                            </video>
+                            <p style="font-weight: bold; margin: 10px 0 5px 0; color: #0b4f34;">گزارش تصویری مراسم</p>
+                            <p style="font-size: 0.85rem; color: #666; margin: 0;"></p>
+                        </div>
+        </div>
+        
+                    </div>
+                </div>
+        
+            <div class="poster-box">
+                <h3>اجتماعات</h3>
+                <p>(زمان : هرشب از ساعت 21:00 الی 22:30)</p>
+            <p>مکان : چهار راه سی و پنج متری ، پنجشنبه شبها حرکت به سمت حرم مطهر</p>
+            </div>
+        </main>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const photos = [...document.querySelectorAll("img")];
+          if (!photos.length) return;
+        
+          let current = 0;
+        
+          const box = document.createElement("div");
+          box.style.cssText = "display:none;position:fixed;inset:0;background:#000b;z-index:9999;align-items:center;justify-content:center;padding:12px;box-sizing:border-box";
+        
+          box.innerHTML = `
+            <button aria-label="عکس قبلی" style="position:absolute;right:12px;top:50%;font-size:28px">‹</button>
+            <img style="width:100%;max-width:600px;height:auto;max-height:85vh;object-fit:contain">
+            <button aria-label="عکس بعدی" style="position:absolute;left:12px;top:50%;font-size:28px">›</button>
+            <button aria-label="بستن" style="position:absolute;top:12px;left:12px;font-size:24px">×</button>
+          `;
+        
+          document.body.appendChild(box);
+          const view = box.querySelector("img");
+          const buttons = box.querySelectorAll("button");
+        
+          function show(index) {
+            current = (index + photos.length) % photos.length;
+            view.src = photos[current].src;
+            box.style.display = "flex";
+          }
+        
+          photos.forEach((photo, index) => {
+            photo.style.cursor = "pointer";
+            photo.addEventListener("click", () => show(index));
+          });
+        
+          buttons[0].onclick = e => { e.stopPropagation(); show(current - 1); };
+          buttons[1].onclick = e => { e.stopPropagation(); show(current + 1); };
+          buttons[2].onclick = () => { box.style.display = "none"; };
+          box.addEventListener("click", e => {
+            if (e.target === box) box.style.display = "none";
+          });
+        });
+        </script>
+        
+    <footer id="contact">
+        <p>ارتباط با دفتر مسجدالنّبی (ص) | کلیه حقوق محفوظ می‌باشد.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() { document.getElementById("myDropdown").classList.toggle("show"); }
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-btn')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) { openDropdown.classList.remove('show'); }
+                }
+            }
+        }
+</script>
+</body>
+</html>
